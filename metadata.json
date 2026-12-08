@@ -1,0 +1,6 @@
+{
+  "name": "Maison Nélya — Modest Everyday Wear",
+  "description": "Minimalist modest women's fashion storefront for Maison Nélya featuring The Perfect Winter Piece with Cash on Delivery across Morocco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
